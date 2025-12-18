@@ -21,4 +21,6 @@ async def on_member_join(member):
             f"🎉 Welcome {member.mention} to **{member.guild.name}**!"
         )
 
-bot.run(os.getenv("MTQ0NDI1NTY0NDA5NzE4NzkyMA.G7Cmc4.yUk2CBld1rzjD4jjR222CAQO48rpkoSYsgxGoc"))
+bot.run(os.getenv("TOKEN"))
+
+
